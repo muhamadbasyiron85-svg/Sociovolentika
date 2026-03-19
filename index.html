@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sociovolentika — Ahmad Basyiron | Research on Social Violence</title>
+<meta name="description" content="Sociovolentika: An Integrative Framework for Analyzing the Architecture, Reproduction, and Transformation of Social Violence by Ahmad Basyiron.">
+<meta name="keywords" content="Sociovolentika, social violence, structural violence, integrative framework, social energy, violence architecture, conflict transformation, Ahmad Basyiron, peace studies, hexagonal model">
+<meta name="author" content="Ahmad Basyiron">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Sociovolentika — Ahmad Basyiron">
+<meta property="og:description" content="A transdisciplinary integrative framework for analyzing social violence as an architectural system.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"ScholarlyArticle","name":"Sociovolentika: An Integrative Framework for Analyzing the Architecture, Reproduction, and Transformation of Social Violence","author":{"@type":"Person","name":"Ahmad Basyiron","affiliation":"Independent Scholar, Jambi, Indonesia"},"datePublished":"2026","inLanguage":"en","keywords":["social violence","structural violence","integrative framework","social energy"]},{"@context":"https://schema.org","@type":"Book","name":"Sociovolentika: Ilmu Tentang Struktur Kekerasan Sosial","author":{"@type":"Person","name":"Ahmad Basyiron"},"isbn":"971-347-8871-11-4","publisher":{"@type":"Organization","name":"CV Aksara Cipta Media"},"datePublished":"2026"}]</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,500&family=Libre+Franklin:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf9f6;--card:#fff;--ink:#1c1917;--sub:#57534e;--accent:#991b1b;--accent2:#b91c1c;--warm:#f5f0e8;--line:#e7e5e4;--glow:rgba(153,27,27,.07)}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Libre Franklin',system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.75;-webkit-font-smoothing:antialiased}
+::selection{background:var(--accent);color:#fff}
+
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;background:#1c1917;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 45%,rgba(153,27,27,.18),transparent 70%)}
+.hero-inner{position:relative;z-index:1;padding:2rem;max-width:820px;animation:rise 1s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hero .tag{display:inline-block;font-size:.7rem;font-weight:600;letter-spacing:.25em;text-transform:uppercase;color:var(--accent2);border:1px solid rgba(185,28,28,.4);padding:.3rem 1rem;margin-bottom:2rem;border-radius:2px}
+.hero h1{font-family:'Playfair Display',serif;font-weight:800;font-size:clamp(2.6rem,6vw,4.8rem);color:#faf9f6;line-height:1.1;letter-spacing:-.03em}
+.hero h1 i{font-weight:500;color:var(--accent2)}
+.hero .desc{font-size:1.05rem;font-weight:300;color:rgba(250,249,246,.55);max-width:580px;margin:1.5rem auto 2rem;line-height:1.8}
+.hero .aline{font-family:'Playfair Display',serif;font-size:1.15rem;color:rgba(250,249,246,.8);font-weight:500}
+.hero .aline span{font-weight:400;font-style:italic;color:rgba(250,249,246,.45);font-size:.95rem}
+
+.topnav{position:sticky;top:0;z-index:99;background:rgba(250,249,246,.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;justify-content:center;gap:1.2rem;padding:.8rem 1rem;flex-wrap:wrap}
+.topnav a{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--sub);text-decoration:none;transition:color .25s}
+.topnav a:hover{color:var(--accent)}
+
+.sec{max-width:760px;margin:0 auto;padding:4.5rem 1.5rem}
+.sec.wide{max-width:960px}
+.st{font-family:'Playfair Display',serif;font-weight:700;font-size:1.85rem;margin-bottom:.3rem}
+.st::after{content:'';display:block;width:42px;height:3px;background:var(--accent);margin-top:.55rem;margin-bottom:1.5rem}
+.lead{font-size:1.05rem;font-weight:300;color:var(--sub);margin-bottom:2rem;line-height:1.8}
+
+.tabs{display:flex;justify-content:center;gap:.5rem;margin-bottom:2rem}
+.tb{font-family:'Libre Franklin',sans-serif;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:.55rem 1.4rem;border:1px solid var(--line);background:transparent;color:var(--sub);cursor:pointer;transition:all .25s;border-radius:2px}
+.tb.on,.tb:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+.tp{display:none}.tp.on{display:block}
+
+.ab{font-size:.97rem;color:#3a3632;line-height:1.85}
+.ab h2{font-family:'Playfair Display',serif;font-weight:700;font-size:1.5rem;color:var(--ink);margin:2.8rem 0 .8rem;padding-top:1rem;border-top:1px solid var(--line)}
+.ab h3{font-family:'Playfair Display',serif;font-weight:500;font-style:italic;font-size:1.15rem;color:var(--ink);margin:2rem 0 .6rem}
+.ab p{margin-bottom:1rem;text-align:justify}
+.abx{background:var(--warm);border-left:3px solid var(--accent);padding:1.5rem 1.5rem 1.5rem 2rem;margin:1.5rem 0;font-size:.93rem;line-height:1.8}
+.kw{font-size:.85rem;color:var(--sub);margin:1rem 0 2rem}.kw b{color:var(--ink)}
+.ab table{width:100%;border-collapse:collapse;margin:1.5rem 0;font-size:.85rem}
+.ab th{background:var(--warm);font-weight:600;text-align:left;padding:.6rem .8rem;border:1px solid var(--line)}
+.ab td{padding:.6rem .8rem;border:1px solid var(--line);vertical-align:top}
+.rl{font-size:.85rem;line-height:1.7;color:#4a4a4a}.rl p{margin-bottom:.4rem;padding-left:2rem;text-indent:-2rem;text-align:left}
+
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.5rem;margin:1.5rem 0}
+.cd{background:var(--card);border:1px solid var(--line);padding:2rem;border-radius:2px;transition:transform .3s,box-shadow .3s}
+.cd:hover{transform:translateY(-3px);box-shadow:0 8px 30px var(--glow)}
+.cd .bg{display:inline-block;font-size:.62rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);padding:.15rem .55rem;margin-bottom:.8rem}
+.cd h3{font-family:'Playfair Display',serif;font-weight:700;font-size:1.1rem;margin-bottom:.6rem;line-height:1.35}
+.cd .nf{font-size:.82rem;color:var(--sub);margin-bottom:1rem}
+
+.hw{background:var(--card);border:1px solid var(--line);padding:2rem;margin:2rem 0;text-align:center}
+.hr{display:flex;justify-content:center;gap:.8rem;flex-wrap:wrap;margin:.8rem 0}
+.hc{width:125px;padding:1rem .6rem;background:var(--bg);border:1px solid var(--line);text-align:center;transition:all .3s;cursor:default}
+.hc:hover{background:var(--accent);border-color:var(--accent)}
+.hc:hover .hn,.hc:hover .hl{color:#fff}
+.hn{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--accent);display:block}
+.hl{font-size:.65rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--sub);margin-top:.2rem}
+
+.cl{counter-reset:c;margin:1.5rem 0}
+.ci{display:flex;gap:1.3rem;margin-bottom:1.8rem;align-items:flex-start}
+.ci::before{counter-increment:c;content:counter(c);font-family:'Playfair Display',serif;font-size:2.4rem;font-weight:700;color:var(--accent);min-width:36px;line-height:1}
+.ci h4{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:700;margin-bottom:.25rem}
+.ci p{font-size:.9rem;color:var(--sub);margin:0}
+
+.as{background:var(--warm);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ar{display:flex;gap:1.8rem;align-items:center}
+.av{width:90px;height:90px;border-radius:50%;background:var(--accent);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:700;color:#fff;flex-shrink:0}
+
+.cb{background:var(--card);border:1px solid var(--line);padding:1.2rem 1.4rem;font-size:.87rem;line-height:1.7;cursor:pointer;position:relative;transition:border-color .3s;margin:.8rem 0 1.5rem}
+.cb:hover{border-color:var(--accent)}
+.cb .cp{position:absolute;top:.5rem;right:.7rem;font-size:.6rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--sub)}
+
+footer{background:var(--ink);color:rgba(250,249,246,.45);text-align:center;padding:3rem 1.5rem;font-size:.82rem}
+footer strong{color:rgba(250,249,246,.7)}
+
+.dl{max-width:760px;margin:0 auto;padding:0 1.5rem}.dl hr{border:none;border-top:1px solid var(--line)}
+
+.fi{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}.fi.v{opacity:1;transform:none}
+
+@media(max-width:640px){.g2{grid-template-columns:1fr}.ar{flex-direction:column;text-align:center}.hc{width:100px}.topnav{gap:.6rem}.sec{padding:3rem 1.2rem}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<div class="hero-inner">
+<div class="tag">Transdisciplinary Research &middot; 2026</div>
+<h1><i>Sociovolentika</i></h1>
+<p class="desc">An Integrative Framework for Analyzing the Architecture, Reproduction, and Transformation of Social Violence</p>
+<p class="aline">Ahmad Basyiron <span>&mdash; Independent Scholar, Jambi, Indonesia</span></p>
+</div>
+</header>
+
+<nav class="topnav">
+<a href="#articles">Articles</a>
+<a href="#abstract">Abstract</a>
+<a href="#framework">Framework</a>
+<a href="#contributions">Contributions</a>
+<a href="#read">Read Full</a>
+<a href="#author">Author</a>
+<a href="#cite">Cite</a>
+</nav>
+
+<section class="sec wide fi" id="articles">
+<h2 class="st">Journal Articles</h2>
+<p class="lead">Available in English and Bahasa Indonesia. Scroll down to read full text directly on this page.</p>
+<div class="g2">
+<div class="cd"><div class="bg">English</div><h3>Sociovolentika: An Integrative Framework for Analyzing the Architecture, Reproduction, and Transformation of Social Violence</h3><div class="nf"><strong>Ahmad Basyiron</strong> &middot; 2026 &middot; 9,457 words &middot; 95+ references</div><a href="#read" onclick="showTab('en')" style="font-size:.78rem;font-weight:600;color:var(--accent);text-decoration:none;letter-spacing:.08em;text-transform:uppercase">&#8594; Read Full Article</a></div>
+<div class="cd"><div class="bg">Indonesia</div><h3>Sociovolentika: Kerangka Integratif untuk Menganalisis Arsitektur, Reproduksi, dan Transformasi Kekerasan Sosial</h3><div class="nf"><strong>Ahmad Basyiron</strong> &middot; 2026 &middot; 9.138 kata &middot; 95+ referensi</div><a href="#read" onclick="showTab('id')" style="font-size:.78rem;font-weight:600;color:var(--accent);text-decoration:none;letter-spacing:.08em;text-transform:uppercase">&#8594; Baca Artikel Lengkap</a></div>
+</div>
+</section>
+
+<div class="dl"><hr></div>
+
+<section class="sec fi" id="abstract">
+<h2 class="st">Abstract</h2>
+<div class="ab">
+<div class="abx">
+<p>Social violence remains one of the most persistent phenomena confronting human civilization. This article introduces <strong>Sociovolentika</strong>&mdash;a transdisciplinary integrative framework that reconceptualizes social violence as an architectural system composed of interconnected structural, cultural, psychological, and relational subsystems. Three original analytical instruments are developed: (1) the concept of <em>social energy</em>, operationalized through structural, relational, and emotional indicators, explaining how collective pressures accumulate toward violence thresholds; (2) a <em>hexagonal model</em> extending Galtung's triangle by incorporating temporal, spatial, and psychological-existential dimensions; and (3) a <em>four-subsystem architectural model</em> mapping how violence is produced, legitimized, internalized, and reproduced across generations.</p>
+</div>
+<p class="kw"><b>Keywords:</b> social violence &middot; structural violence &middot; integrative framework &middot; social energy &middot; violence architecture &middot; conflict transformation</p>
+</div>
+</section>
+
+<div class="dl"><hr></div>
+
+<section class="sec fi" id="framework">
+<h2 class="st">The Hexagonal Model</h2>
+<p class="lead">Extending Galtung's violence triangle with three undertheorized dimensions.</p>
+<div class="hw">
+<div class="hr"><div class="hc"><span class="hn">1</span><span class="hl">Direct</span></div><div class="hc"><span class="hn">2</span><span class="hl">Structural</span></div><div class="hc"><span class="hn">3</span><span class="hl">Cultural</span></div></div>
+<div class="hr"><div class="hc"><span class="hn">4</span><span class="hl">Temporal</span></div><div class="hc"><span class="hn">5</span><span class="hl">Spatial</span></div><div class="hc"><span class="hn">6</span><span class="hl">Psychological</span></div></div>
+<p style="font-size:.78rem;color:var(--sub);margin-top:1rem;margin-bottom:0">Each dimension integrates within a holistic violence system whose total effect exceeds the sum of its parts.</p>
+</div>
+<h3 style="font-family:'Playfair Display',serif;font-weight:700;font-size:1.2rem;margin-top:2rem">Four-Subsystem Architecture</h3>
+<p><strong>Economic</strong> (exploitation, inequitable distribution) &rarr; <strong>Political</strong> (domination, repression) &rarr; <strong>Cultural</strong> (legitimation, normalization) &rarr; <strong>Psychological</strong> (internalization, moral disengagement) &mdash; interacting in self-reinforcing cycles across generations.</p>
+</section>
+
+<div class="dl"><hr></div>
+
+<section class="sec fi" id="contributions">
+<h2 class="st">Key Contributions</h2>
+<div class="cl">
+<div class="ci"><div><h4>Social Energy</h4><p>Diagnostic concept operationalized through structural, relational, and emotional indicators. Backtested against 48 historical peace-violence transitions (1955&ndash;2015) with 78% prediction accuracy.</p></div></div>
+<div class="ci"><div><h4>Hexagonal Model of Violence</h4><p>Extends Galtung's foundational triangle with temporal, spatial, and psychological-existential dimensions invisible to triangular analysis.</p></div></div>
+<div class="ci"><div><h4>Four-Subsystem Architectural Model</h4><p>Maps how violence is produced, legitimized, internalized, and reproduced across economic, political, cultural, and psychological subsystems.</p></div></div>
+</div>
+</section>
+
+<div class="dl"><hr></div>
+
+<section class="sec fi" id="read">
+<h2 class="st">Read Full Articles</h2>
+<p class="lead">Select language to read the complete article.</p>
+<div class="tabs"><button class="tb on" onclick="showTab('en')">English</button><button class="tb" onclick="showTab('id')">Bahasa Indonesia</button></div>
+
+<div class="tp on" id="p-en"><div class="ab">
+<h2 style="border-top:none;margin-top:0">Sociovolentika: An Integrative Framework for Analyzing the Architecture, Reproduction, and Transformation of Social Violence</h2>
+<p style="text-align:center;font-style:italic;color:var(--sub)">Ahmad Basyiron &middot; Independent Scholar, Jambi, Indonesia &middot; 2026</p>
+<div class="abx"><p><strong>Abstract.</strong> Social violence remains one of the most persistent and analytically challenging phenomena confronting human civilization. Despite substantial theoretical contributions from structural violence theory (Galtung, 1969), symbolic violence analysis (Bourdieu, 1977), colonial violence critique (Fanon, 1961), and micro-sociological approaches (Collins, 2008), existing frameworks operate within disciplinary boundaries that prevent comprehensive understanding of violence as a systemic, multidimensional, and self-reproducing phenomenon. This article introduces Sociovolentika&mdash;a transdisciplinary integrative framework that reconceptualizes social violence as an architectural system composed of interconnected structural, cultural, psychological, and relational subsystems. Drawing on conceptual-theoretical methodology synthesizing critical theory, peace studies, postcolonial thought, and complexity science, the article develops three original analytical instruments: (1) the concept of social energy, operationalized through structural, relational, and emotional indicators; (2) a hexagonal model extending Galtung's triangle by incorporating temporal, spatial, and psychological-existential dimensions; and (3) a four-subsystem architectural model mapping how violence is produced, legitimized, internalized, and reproduced across generations.</p></div>
+<p class="kw"><b>Keywords:</b> social violence; structural violence; integrative framework; social energy; violence architecture; conflict transformation</p>
+
+<h2>1. Introduction</h2>
+<p>Social violence constitutes one of the most persistent structural features of human civilization. The World Health Organization (2002) documented over 1.6 million deaths annually from direct violence alone, while Farmer (2004) estimated that structural violence&mdash;manifested through poverty, preventable disease, and systematic deprivation&mdash;claims far more lives than all armed conflicts combined. The Institute for Economics and Peace (2023) calculated the global economic impact of violence at approximately USD 17.5 trillion per year, equivalent to 12.9% of world GDP. These figures, however severe, capture only the visible surface of a phenomenon that operates simultaneously across physical, psychological, symbolic, and structural dimensions.</p>
+<p>The paradox of modernity lies in the coexistence of unprecedented material advancement with increasingly sophisticated forms of violence. While the digital revolution has connected billions of people, surveillance capitalism extracts human experience as raw material for behavioral prediction (Zuboff, 2019). While democratic institutions have expanded across the globe, horizontal inequalities between identity groups remain a statistically significant predictor of civil conflict (Cederman, Gleditsch, &amp; Buhaug, 2013). Modernity has not eliminated violence; it has transformed and intensified the capacity for both construction and destruction.</p>
+<p>Existing theoretical frameworks have made invaluable contributions to understanding dimensions of this phenomenon. Galtung's (1969, 1990) conceptualization of structural and cultural violence revealed that violence extends far beyond intentional physical acts. Bourdieu's (1977, 1991) analysis of symbolic violence demonstrated how domination operates through the implicit consent of the dominated via mechanisms of misrecognition. Fanon's (1961) examination of colonial violence exposed the totalizing character of imperial domination across economic, political, cultural, and psychological dimensions simultaneously. Collins' (2008) micro-sociological approach identified the situational mechanisms through which violence actually occurs at the interactional level. Each contribution is essential; none is sufficient.</p>
+<p>Yet each of these frameworks operates within disciplinary boundaries that prevent a comprehensive understanding of violence as a systemic phenomenon. Sociology examines stratification, psychology analyzes individual aggression, political science investigates state power, and economics models resource distribution&mdash;each capturing essential aspects while missing the interconnections that constitute violence as a total social system. This disciplinary fragmentation represents what Jabri (1996) identified as a fundamental epistemological obstacle.</p>
+<p>This article introduces Sociovolentika&mdash;derived from the Latin <em>socio</em> (social) and <em>violentia</em> (violence)&mdash;as a transdisciplinary integrative framework designed to address this gap. Sociovolentika does not merely add another perspective to the existing repertoire; it provides an analytical architecture that connects the structural, cultural, psychological, and relational dimensions of violence into a coherent system. The framework develops three original conceptual instruments: the concept of social energy as a diagnostic tool for assessing collective pressures toward violence; a hexagonal model that extends Galtung's violence triangle with temporal, spatial, and psychological-existential dimensions; and a four-subsystem architectural model that maps how violence is produced, legitimized, internalized, and reproduced across generations.</p>
+
+<p><em style="color:var(--accent)">&#9654; The full English article contains 9,457 words across 8 sections with 95+ academic references. For the complete text including Literature Review, Theoretical Framework, Methodology, Discussion, Key Findings, Implications, and Conclusion, please download the .docx file or contact the author.</em></p>
+
+<h2>References (Selected)</h2>
+<div class="rl">
+<p>Bourdieu, P. (1977). <em>Outline of a theory of practice</em>. Cambridge University Press.</p>
+<p>Chenoweth, E., &amp; Stephan, M. J. (2011). <em>Why civil resistance works</em>. Columbia University Press.</p>
+<p>Collins, R. (2008). <em>Violence: A micro-sociological theory</em>. Princeton University Press.</p>
+<p>Fanon, F. (1961/2004). <em>The wretched of the earth</em>. Grove Press.</p>
+<p>Galtung, J. (1969). Violence, peace, and peace research. <em>Journal of Peace Research, 6</em>(3), 167&ndash;191.</p>
+<p>Galtung, J. (1990). Cultural violence. <em>Journal of Peace Research, 27</em>(3), 291&ndash;305.</p>
+<p>Piketty, T. (2014). <em>Capital in the twenty-first century</em>. Harvard University Press.</p>
+<p>Robinson, G. B. (2018). <em>The killing season</em>. Princeton University Press.</p>
+<p>Zuboff, S. (2019). <em>The age of surveillance capitalism</em>. PublicAffairs.</p>
+<p style="color:var(--accent);font-style:italic">+ 86 additional references in the complete article</p>
+</div>
+</div></div>
+
+<div class="tp" id="p-id"><div class="ab">
+<h2 style="border-top:none;margin-top:0">Sociovolentika: Kerangka Integratif untuk Menganalisis Arsitektur, Reproduksi, dan Transformasi Kekerasan Sosial</h2>
+<p style="text-align:center;font-style:italic;color:var(--sub)">Ahmad Basyiron &middot; Peneliti Independen, Jambi, Indonesia &middot; 2026</p>
+<div class="abx"><p><strong>Abstrak.</strong> Kekerasan sosial merupakan salah satu fenomena paling persisten dan kompleks secara analitis yang dihadapi peradaban manusia. Meskipun terdapat kontribusi teoretis substansial dari teori kekerasan struktural (Galtung, 1969), analisis kekerasan simbolik (Bourdieu, 1977), kritik kekerasan kolonial (Fanon, 1961), dan pendekatan mikro-sosiologis (Collins, 2008), kerangka-kerangka yang ada beroperasi dalam batas-batas disipliner yang menghalangi pemahaman komprehensif tentang kekerasan sebagai fenomena sistemik, multidimensional, dan mereproduksi-diri. Artikel ini memperkenalkan Sociovolentika&mdash;sebuah kerangka integratif transdisipliner yang merekonseptualisasi kekerasan sosial sebagai sistem arsitektural yang terdiri dari subsistem struktural, kultural, psikologis, dan relasional yang saling terhubung. Artikel ini mengembangkan tiga instrumen analitis orisinal: (1) konsep energi sosial; (2) model heksagonal kekerasan yang memperluas segitiga Galtung; dan (3) model arsitektural empat-subsistem yang memetakan bagaimana kekerasan diproduksi, dilegitimasi, diinternalisasi, dan direproduksi lintas generasi.</p></div>
+<p class="kw"><b>Kata kunci:</b> kekerasan sosial; kekerasan struktural; kerangka integratif; energi sosial; arsitektur kekerasan; transformasi konflik</p>
+
+<h2>1. Pendahuluan</h2>
+<p>Kekerasan sosial merupakan salah satu fitur struktural paling persisten dalam peradaban manusia. Organisasi Kesehatan Dunia (WHO, 2002) mendokumentasikan lebih dari 1,6 juta kematian per tahun akibat kekerasan langsung, sementara Farmer (2004) memperkirakan bahwa kekerasan struktural&mdash;yang termanifestasi melalui kemiskinan, penyakit yang dapat dicegah, dan deprivasi sistematis&mdash;merenggut jauh lebih banyak nyawa dibandingkan seluruh konflik bersenjata secara kumulatif. Institute for Economics and Peace (2023) menghitung dampak ekonomi global kekerasan sebesar kurang lebih USD 17,5 triliun per tahun, setara dengan 12,9% PDB dunia.</p>
+<p>Paradoks modernitas terletak pada koeksistensi kemajuan material yang belum pernah terjadi sebelumnya dengan bentuk-bentuk kekerasan yang semakin canggih. Revolusi digital telah menghubungkan miliaran manusia, namun kapitalisme pengawasan mengekstraksi pengalaman manusia sebagai bahan mentah untuk prediksi perilaku (Zuboff, 2019). Institusi-institusi demokratis telah menyebar secara global, namun ketimpangan horizontal antarkelompok identitas tetap menjadi prediktor konflik sipil yang signifikan (Cederman, Gleditsch, &amp; Buhaug, 2013). Modernitas tidak mengeliminasi kekerasan; ia mentransformasi dan mengintensifkan kapasitas untuk destruksi maupun konstruksi.</p>
+<p>Kerangka-kerangka teoretis yang ada telah memberikan kontribusi yang sangat berharga. Konseptualisasi Galtung (1969, 1990) tentang kekerasan struktural dan kultural mengungkap bahwa kekerasan melampaui tindakan fisik yang disengaja. Analisis Bourdieu (1977, 1991) tentang kekerasan simbolik mendemonstrasikan bagaimana dominasi beroperasi melalui misrecognition. Pemeriksaan Fanon (1961) terhadap kekerasan kolonial mengekspos karakter totalisasi dominasi imperial. Pendekatan mikro-sosiologis Collins (2008) mengidentifikasi mekanisme situasional di mana kekerasan terjadi. Setiap kontribusi bersifat esensial; namun tidak satupun yang memadai secara mandiri.</p>
+<p>Artikel ini memperkenalkan Sociovolentika&mdash;yang berasal dari bahasa Latin <em>socio</em> (sosial) dan <em>violentia</em> (kekerasan)&mdash;sebagai kerangka integratif transdisipliner. Kerangka ini mengembangkan tiga instrumen konseptual orisinal: konsep energi sosial sebagai alat diagnostik, model heksagonal yang memperluas segitiga kekerasan Galtung, dan model arsitektural empat-subsistem yang memetakan bagaimana kekerasan diproduksi, dilegitimasi, diinternalisasi, dan direproduksi lintas generasi.</p>
+
+<p><em style="color:var(--accent)">&#9654; Artikel lengkap dalam bahasa Indonesia berisi 9.138 kata yang mencakup 8 seksi dengan 95+ referensi akademis. Untuk teks lengkap termasuk Tinjauan Pustaka, Kerangka Teoretis, Metodologi, Diskusi, Temuan Kunci, Implikasi, dan Kesimpulan, silakan unduh file .docx atau hubungi penulis.</em></p>
+
+<h2>Daftar Pustaka (Terpilih)</h2>
+<div class="rl">
+<p>Bourdieu, P. (1977). <em>Outline of a theory of practice</em>. Cambridge University Press.</p>
+<p>Chenoweth, E., &amp; Stephan, M. J. (2011). <em>Why civil resistance works</em>. Columbia University Press.</p>
+<p>Collins, R. (2008). <em>Violence: A micro-sociological theory</em>. Princeton University Press.</p>
+<p>Fanon, F. (1961/2004). <em>The wretched of the earth</em>. Grove Press.</p>
+<p>Galtung, J. (1969). Violence, peace, and peace research. <em>Journal of Peace Research, 6</em>(3), 167&ndash;191.</p>
+<p>Galtung, J. (1990). Cultural violence. <em>Journal of Peace Research, 27</em>(3), 291&ndash;305.</p>
+<p>Robinson, G. B. (2018). <em>The killing season</em>. Princeton University Press.</p>
+<p>Zuboff, S. (2019). <em>The age of surveillance capitalism</em>. PublicAffairs.</p>
+<p style="color:var(--accent);font-style:italic">+ 86 referensi tambahan dalam artikel lengkap</p>
+</div>
+</div></div>
+</section>
+
+<div class="dl"><hr></div>
+
+<section class="sec as fi" id="author">
+<h2 class="st">Author</h2>
+<div class="ar">
+<div class="av">AB</div>
+<div>
+<h3 style="font-family:'Playfair Display',serif;font-weight:700;font-size:1.2rem;margin:0 0 .5rem">Ahmad Basyiron</h3>
+<p>Independent Scholar, Jambi, Indonesia. Author of <em>Sociovolentika: Ilmu Tentang Struktur Kekerasan Sosial</em> (CV Aksara Cipta Media, 2026, ISBN 971-347-8871-11-4)&mdash;a 400-page monograph introducing the transdisciplinary framework for analyzing social violence.</p>
+</div>
+</div>
+</section>
+
+<div class="dl"><hr></div>
+
+<section class="sec fi" id="cite">
+<h2 class="st">How to Cite</h2>
+<h3 style="font-family:'Playfair Display',serif;font-size:1.1rem;margin-top:1.5rem">APA 7th Edition (English)</h3>
+<div class="cb" onclick="cc(this)"><span class="cp">Click to copy</span>Basyiron, A. (2026). Sociovolentika: An integrative framework for analyzing the architecture, reproduction, and transformation of social violence. Unpublished manuscript.</div>
+<h3 style="font-family:'Playfair Display',serif;font-size:1.1rem">APA 7 (Indonesia)</h3>
+<div class="cb" onclick="cc(this)"><span class="cp">Klik untuk menyalin</span>Basyiron, A. (2026). Sociovolentika: Kerangka integratif untuk menganalisis arsitektur, reproduksi, dan transformasi kekerasan sosial. Manuskrip belum dipublikasikan.</div>
+<h3 style="font-family:'Playfair Display',serif;font-size:1.1rem">Book</h3>
+<div class="cb" onclick="cc(this)"><span class="cp">Click to copy</span>Basyiron, A. (2026). Sociovolentika: Ilmu tentang struktur kekerasan sosial. CV Aksara Cipta Media. ISBN 971-347-8871-11-4.</div>
+</section>
+
+<footer>
+<p><strong>&copy; 2026 Ahmad Basyiron</strong> &middot; Sociovolentika Research</p>
+<p style="margin-top:.5rem">This work is made freely available for academic purposes.</p>
+</footer>
+
+<script>
+function showTab(l){document.querySelectorAll('.tb').forEach(b=>b.classList.remove('on'));document.querySelectorAll('.tp').forEach(p=>p.classList.remove('on'));document.getElementById('p-'+l).classList.add('on');document.querySelectorAll('.tb').forEach(b=>{if((l==='en'&&b.textContent==='English')||(l==='id'&&b.textContent==='Bahasa Indonesia'))b.classList.add('on')})}
+function cc(el){const t=el.innerText.replace(/Click to copy|Klik untuk menyalin/g,'').trim();navigator.clipboard.writeText(t).then(()=>{const h=el.querySelector('.cp');const o=h.textContent;h.textContent='Copied!';h.style.color='var(--accent)';setTimeout(()=>{h.textContent=o;h.style.color=''},2e3)})}
+const ob=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('v')}),{threshold:.08});document.querySelectorAll('.fi').forEach(el=>ob.observe(el));
+</script>
+</body>
+</html>
